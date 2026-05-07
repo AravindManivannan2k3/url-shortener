@@ -82,3 +82,12 @@ curl http://localhost:5000/urls
 ```bash
 curl -X DELETE http://localhost:5000/abc123
 ```
+
+
+
+output:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8d7b9ad9-3a4e-46cd-aa4d-4be49fc75f53" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ca718dcf-8bee-478c-b7ea-8d39d65f2727" />
+
+
